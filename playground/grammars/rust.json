@@ -1,0 +1,11 @@
+{
+  "name": "Rust",
+  "tag": "v0.10.4",
+  "target": "Rust 1.101.0, Edition 2024",
+  "sample": [
+    "fn main() {",
+    "  let name = \"World\";",
+    "  println!(\"Hello, {name}!\");",
+    "}"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Zsh",
+  "tag": "v0.14.3",
+  "target": "Z Shell 5.9.3",
+  "sample": ["name=\"World\"", "echo \"Hello, $name!\""]
+}

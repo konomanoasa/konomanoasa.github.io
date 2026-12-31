@@ -1,0 +1,9 @@
+{
+  "name": "TypeScript",
+  "tag": "v0.6.4",
+  "target": "TypeScript 7.1.2",
+  "sample": [
+    "const name: string = \"World\";",
+    "console.log(`Hello, ${name}!`);"
+  ]
+}

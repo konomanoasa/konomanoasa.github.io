@@ -1,0 +1,6 @@
+{
+  "name": "Swift",
+  "tag": "v0.6.3",
+  "target": "Swift 6.4.4",
+  "sample": ["let name = \"World\"", "print(\"Hello, \\(name)!\")"]
+}

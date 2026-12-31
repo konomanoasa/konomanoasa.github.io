@@ -1,0 +1,60 @@
+#editor,
+#tree {
+  color-scheme: dark;
+  background: #22272e;
+  color: white;
+  border: 2px inset #aaa;
+}
+#editor .cm-editor {
+  height: max(12em, 32svh);
+}
+#editor .cm-scroller {
+  font: 16px / 1.5 monospace;
+}
+#editor .cm-content {
+  caret-color: white;
+}
+#editor .cm-gutters {
+  background: #22272e;
+  color: #8b949e;
+  border-right: 1px solid #373e47;
+}
+#editor .source-preview,
+#editor ::selection {
+  background: #304d70;
+}
+#tree {
+  max-height: 42svh;
+  overflow: auto;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  user-select: none;
+  -webkit-user-select: none;
+  padding: 0.5em;
+  color: #adbac7;
+  font: 14px / 1.5 monospace;
+}
+#tree > span {
+  display: inline-block;
+  min-width: 100%;
+  cursor: pointer;
+}
+#tree > span:hover {
+  background: #2d333b;
+}
+#tree > span[aria-current] {
+  background: #304d70;
+  box-shadow: inset 3px 0 #6cb6ff;
+}
+#tree .type {
+  color: #6cb6ff;
+}
+#tree .property {
+  color: #8ddb8c;
+}
+#tree .error {
+  color: #f47067;
+}
+#status::before {
+  content: "● ";
+}

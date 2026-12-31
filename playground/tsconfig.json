@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "module": "nodenext",
+    "noEmit": true,
+    "noImplicitAny": false,
+    "types": ["node", "emscripten"]
+  },
+  "include": ["scripts/**/*.js", "src/**/*.js"]
+}

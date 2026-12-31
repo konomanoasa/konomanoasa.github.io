@@ -1,0 +1,11 @@
+{
+  "name": "Markdown",
+  "tag": "v0.5.3",
+  "target": "GitHub Flavored Markdown 0.29-gfm",
+  "sample": [
+    "# Hello, World!",
+    "",
+    "- [x] Write **Markdown**",
+    "- [ ] Explore the syntax tree"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Python",
+  "tag": "v0.10.4",
+  "target": "Python 3.15.3",
+  "sample": ["name = \"World\"", "print(f\"Hello, {name}!\")"]
+}

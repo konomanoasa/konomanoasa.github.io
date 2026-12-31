@@ -1,0 +1,12 @@
+{
+  "name": "Go",
+  "tag": "v0.5.4",
+  "target": "Go 1.27.5",
+  "sample": [
+    "package main",
+    "",
+    "func main() {",
+    "  println(\"Hello, World!\")",
+    "}"
+  ]
+}
